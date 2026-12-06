@@ -57,7 +57,7 @@ Tested on one V.Reader with the firmware from VTech's standard SD update.
 Other firmware versions or regional models have not been tested yet.
 
 ## Safety
-
+**I am NOT responsible for any damage that happens to your V.Reader or any other devices.**
 The risk to the console is very low, but this is unofficial software tested on
 only one V.Reader. Use it at your own risk.
 
