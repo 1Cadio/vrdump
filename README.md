@@ -1,8 +1,6 @@
 # V.Reader SD Cart Dumper
 
-Dump (archive) VTech V.Reader cartridges to an SD card. Nothing is installed
-on the console: it boots from the SD card, dumps the cart, and goes back to
-normal when the card is removed.
+Dump (archive) VTech V.Reader cartridges to an SD card. 
 
 ## What you need
 
