@@ -27,7 +27,7 @@ SD card
 
 1. With the V.Reader **off**, insert the SD card.
 2. Power on. The card must be in at power-on, or the console boots normally.
-3. Wait for the normal menu and the **VRDUMP 1.2 READY** banner at the top of the screen.
+3. Wait for the normal menu and the **VRDUMP 1.3 READY** banner at the top of the screen.
 4. Insert a cartridge. The banner shows progress; wait for **DONE**.
 5. Swap carts to dump more, as long as there is space on the card.
 6. Power off and move the card to your PC.
