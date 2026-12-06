@@ -40,8 +40,8 @@ if something goes wrong.
 
 ## Going back to normal
 
-Power off and remove the card. The console's internal memory is never written,
-so it starts exactly as before.
+Power off and remove the card. Nothing is installed on the console, so it
+starts exactly as before.
 
 ## If it doesn't work
 
@@ -55,6 +55,42 @@ so it starts exactly as before.
 
 Tested on one V.Reader with the firmware from VTech's standard SD update.
 Other firmware versions or regional models have not been tested yet.
+
+## Safety
+
+The risk to the console is very low, but this is unofficial software tested on
+only one V.Reader. Use it at your own risk.
+
+What it does and doesn't touch:
+
+- **The boot loader is never changed.** `SDBoot.bin` is loaded into RAM only.
+  The console's built-in loader, which runs SD card files at power-on, stays
+  exactly as it was.
+- **Nothing is installed.** The dumper writes only to the SD card, and the
+  cartridge is opened read-only. The rest of the system is VTech's normal
+  software from internal memory, which saves settings and progress the same way
+  it always does.
+- **No hardware settings are changed.** There's no overclocking and no change
+  to power or battery handling. The kernel is VTech's own, with one small
+  launcher added.
+
+What hasn't been tested:
+
+- **Other firmware versions.** `SDBoot.bin` contains the Linux kernel from one
+  VTech update. On a console with older or newer system software, the most
+  likely result is that it boots normally, or boots without the banner. A
+  mismatch causing problems with the menu or saved data is unlikely but hasn't
+  been ruled out.
+- **Other hardware revisions and regional models.**
+
+If something goes wrong:
+
+- **Black screen or no banner:** power off, remove the card, and power on.
+- **The console misbehaves even without the card:** reinstall VTech's official
+  SD-card firmware update. Because the boot loader is never changed, the
+  console can always be restored this way.
+- **Removing the card or turning off during a dump** only affects the dump
+  file and the SD card, not the console.
 
 ## How it works
 
